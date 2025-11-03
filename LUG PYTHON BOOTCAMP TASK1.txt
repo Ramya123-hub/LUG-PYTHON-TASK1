@@ -1,0 +1,20 @@
+Create a python script that takes percentage in input and prints the grade A, B, C, D 75-100 - A Grade 50-74 - B Grade 25-49 - C Grade value<=24 - D grade
+
+
+PROGRAM:
+
+percentage = float(input("Enter your percentage: "))
+
+if percentage >= 75 and percentage <= 100:
+    print("A Grade")
+elif percentage >= 50 and percentage <= 74:
+    print("B Grade")
+elif percentage >= 25 and percentage <= 49:
+    print("C Grade")
+elif percentage <= 24 and percentage >= 0:
+    print("D Grade")
+else:
+    print("Invalid Percentage")
+OUTPUT:
+Enter your percentage: 82
+A Grade
